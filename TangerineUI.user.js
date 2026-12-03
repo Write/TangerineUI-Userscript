@@ -210,7 +210,7 @@
     const TAG_V4_3 = "v2.3";                              // For Mastodon 4.3.x — nileane repo
     const TAG_V4_4 = "v2.4.4";                            // For Mastodon 4.4.x — nileane repo
     const TAG_V4_5 = "v2.5.4-EOL";                        // For Mastodon 4.5.x — nileane repo (final release)
-    const TAG_V4_6_PLUS = "2.6.6";                        // For Mastodon >= 4.6.0 — mattbirchler/Tangerine-Neue fork
+    const TAG_V4_6_PLUS = "3.0.0";                        // For Mastodon >= 4.6.0 — mattbirchler/Tangerine-Neue fork
 
     /* ---------------------------------------------------------------
      *  CDN BASE URLS
